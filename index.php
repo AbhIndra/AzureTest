@@ -10,6 +10,6 @@ if(isset($_GET['nm']))
 {
   $nm = $_GET['nm'];
 
-  echo "Hi $nm";
+  echo "Hi, $nm";
 } 
 ?>
